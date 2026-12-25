@@ -1,4 +1,8 @@
 # Project 1 - Simple Todo App
+
+> [!NOTE]
+> This is old Android coursework, kept as an archive. It isn't maintained, and the app may no longer build or run.
+
 Simple Todo App is an android app that allows building a todo list and basic todo items management functionality including adding new items, editing and deleting an existing item.
 
 Submitted by: Christopher Obando
